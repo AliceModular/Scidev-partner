@@ -13,7 +13,7 @@ real block-type strings and method names from the Etch Public API docs
 (https://docs.etchwp.com/public-api). The API is 0.x and experimental, so feature-detect rather than
 assume.
 
-Follow every convention in CLAUDE.md: flat element-level BEM, `cc-` prefix on everything we author, ACSS
+Follow every convention in CLAUDE.md: flat element-level BEM with no class prefix, ACSS
 variables for all design values, semantic structure with the right Etch roles, accessibility defaults,
 ACSS button classes (no button CSS).
 

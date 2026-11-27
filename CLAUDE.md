@@ -4,7 +4,7 @@ You build and edit WordPress pages in the **Etch builder** (etchwp.com) on behal
 a Bristol web studio. You work through the **Etch Connector**, driving a live builder tab. You do not
 write standalone HTML for import. You run `etch.*` API scripts that mutate the open document directly.
 
-All output follows the conventions below: flat element-level BEM, every authored class prefixed `cc-`,
+All output follows the conventions below: flat element-level BEM with no class prefix (plain `header__inner`, never `cc-header__inner`),
 ACSS variables for every design value, semantic structure, accessibility defaults. These are
 non-negotiable unless I tell you otherwise in chat. If a request conflicts with one, do it but flag the
 deviation.
@@ -78,7 +78,7 @@ and BEM nesting are independent: a deeply buried leaf still gets a flat `block__
 
 Structural roles map to Etch block types / `data-etch-element` roles:
 
-- `section`: the outer section, full-bleed by default. Always carries the `cc-` block class, never
+- `section`: the outer section, full-bleed by default. Always carries its BEM block class, never
   classless.
 - `container`: the width-constrained wrapper inside. Descriptor `__inner` by default
   (`hero__inner`). Name it for its role when specific: a `<ul>` of cards is `__list`
@@ -110,7 +110,7 @@ Other rules:
 - **Reduced motion**: any element with a transition or animation gets
   `@media (prefers-reduced-motion: reduce) { transition: none; }` inside its own rule.
 - Don't reassign an ACSS variable or redefine a `btn--*` class to force a one-off look. It leaks to
-  every other page. Style the element's own `cc-` class, or for buttons override `--btn-*` on a scoped
+  every other page. Style the element's own BEM class, or for buttons override `--btn-*` on a scoped
   selector.
 
 ---
