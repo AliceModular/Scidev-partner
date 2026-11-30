@@ -22,7 +22,7 @@ mutate. Batch related block/style edits, then `await etch.saveAsync()` once. Aft
 change landed. Flag anything you inferred. Stop and ask before anything destructive or before touching a
 shared component or global stylesheet.
 
-The tab I'm working in is: Kontechs. Treat it as production unless I tell you it's
+The tab I'm working in is: scidev (connects as `scidev-partner.tempurl.host`). Treat it as production unless I tell you it's
 staging.
 
 First task: **[describe what you want built]**
